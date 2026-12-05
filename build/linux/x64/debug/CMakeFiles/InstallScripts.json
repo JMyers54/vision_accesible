@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/juandiego/programaci\u00f3n/ultima clase taller/proyecto/vision_accesible/build/linux/x64/debug/cmake_install.cmake",
+		"/home/juandiego/programaci\u00f3n/ultima clase taller/proyecto/vision_accesible/build/linux/x64/debug/flutter/cmake_install.cmake",
+		"/home/juandiego/programaci\u00f3n/ultima clase taller/proyecto/vision_accesible/build/linux/x64/debug/runner/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

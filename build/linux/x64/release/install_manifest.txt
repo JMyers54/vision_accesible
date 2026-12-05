@@ -1,0 +1,16 @@
+/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/build/linux/x64/release/bundle/vision_accesible
+/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/build/linux/x64/release/bundle/data/icudtl.dat
+/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/build/linux/x64/release/bundle/lib/libflutter_linux_gtk.so
+/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/build/linux/x64/release/bundle/data/flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf
+/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/build/linux/x64/release/bundle/data/flutter_assets/packages/material_ui/shaders/ink_sparkle.frag
+/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/build/linux/x64/release/bundle/data/flutter_assets/fonts/MaterialIcons-Regular.otf
+/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/build/linux/x64/release/bundle/data/flutter_assets/AssetManifest.bin
+/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/build/linux/x64/release/bundle/data/flutter_assets/AssetManifest.bin.json
+/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/build/linux/x64/release/bundle/data/flutter_assets/FontManifest.json
+/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/build/linux/x64/release/bundle/data/flutter_assets/NOTICES
+/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/build/linux/x64/release/bundle/data/flutter_assets/shaders/ink_sparkle.frag
+/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/build/linux/x64/release/bundle/data/flutter_assets/shaders/stretch_effect.frag
+/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/build/linux/x64/release/bundle/data/flutter_assets/NativeAssetsManifest.json
+/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/build/linux/x64/release/bundle/data/flutter_assets/NOTICES.Z
+/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/build/linux/x64/release/bundle/data/flutter_assets/version.json
+/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/build/linux/x64/release/bundle/lib/libapp.so

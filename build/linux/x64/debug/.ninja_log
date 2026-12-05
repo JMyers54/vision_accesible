@@ -1,0 +1,56 @@
+# ninja log v7
+3	21391	1796426102463245690	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/libflutter_linux_gtk.so	541366ff0f256669
+3	21391	1796426102463245690	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_basic_message_channel.h	541366ff0f256669
+3	21391	1796426102463245690	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_binary_codec.h	541366ff0f256669
+3	21391	1796426102463245690	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_binary_messenger.h	541366ff0f256669
+3	21391	1796426102463245690	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_dart_project.h	541366ff0f256669
+3	21391	1796426102463245690	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_engine.h	541366ff0f256669
+3	21391	1796426102463245690	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_json_message_codec.h	541366ff0f256669
+3	21391	1796426102463245690	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_json_method_codec.h	541366ff0f256669
+3	21391	1796426102463245690	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_message_codec.h	541366ff0f256669
+3	21391	1796426102463245690	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_method_call.h	541366ff0f256669
+3	21391	1796426102463245690	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_method_channel.h	541366ff0f256669
+3	21391	1796426102463245690	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_method_codec.h	541366ff0f256669
+3	21391	1796426102463245690	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_method_response.h	541366ff0f256669
+3	21391	1796426102463245690	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_plugin_registrar.h	541366ff0f256669
+3	21391	1796426102463245690	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_plugin_registry.h	541366ff0f256669
+3	21391	1796426102463245690	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_standard_message_codec.h	541366ff0f256669
+3	21391	1796426102463245690	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_standard_method_codec.h	541366ff0f256669
+3	21391	1796426102463245690	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_string_codec.h	541366ff0f256669
+3	21391	1796426102463245690	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_value.h	541366ff0f256669
+3	21391	1796426102463245690	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_view.h	541366ff0f256669
+3	21391	1796426102463245690	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/flutter_linux.h	541366ff0f256669
+3	21391	1796426102463245690	flutter/_phony_	541366ff0f256669
+3	21391	1796426102463245690	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/build/linux/x64/debug/flutter/_phony_	541366ff0f256669
+21394	22573	1796426123855275237	runner/CMakeFiles/vision_accesible.dir/main.cc.o	84f2e06bebed26dc
+21396	22694	1796426123856278298	runner/CMakeFiles/vision_accesible.dir/__/flutter/generated_plugin_registrant.cc.o	7d1088e5df01b637
+21395	22729	1796426123855278180	runner/CMakeFiles/vision_accesible.dir/my_application.cc.o	4ed7490978f50422
+22731	23009	1796426125191436181	intermediates_do_not_run/vision_accesible	95f5b73c5f25dc26
+23009	23146	1796426125470257450	CMakeFiles/install.util	281ec3de204eb5f1
+7	10431	1796427822953782833	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/libflutter_linux_gtk.so	541366ff0f256669
+7	10431	1796427822953782833	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_basic_message_channel.h	541366ff0f256669
+7	10431	1796427822953782833	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_binary_codec.h	541366ff0f256669
+7	10431	1796427822953782833	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_binary_messenger.h	541366ff0f256669
+7	10431	1796427822953782833	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_dart_project.h	541366ff0f256669
+7	10431	1796427822953782833	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_engine.h	541366ff0f256669
+7	10431	1796427822953782833	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_json_message_codec.h	541366ff0f256669
+7	10431	1796427822953782833	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_json_method_codec.h	541366ff0f256669
+7	10431	1796427822953782833	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_message_codec.h	541366ff0f256669
+7	10431	1796427822953782833	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_method_call.h	541366ff0f256669
+7	10431	1796427822953782833	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_method_channel.h	541366ff0f256669
+7	10431	1796427822953782833	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_method_codec.h	541366ff0f256669
+7	10431	1796427822953782833	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_method_response.h	541366ff0f256669
+7	10431	1796427822953782833	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_plugin_registrar.h	541366ff0f256669
+7	10431	1796427822953782833	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_plugin_registry.h	541366ff0f256669
+7	10431	1796427822953782833	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_standard_message_codec.h	541366ff0f256669
+7	10431	1796427822953782833	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_standard_method_codec.h	541366ff0f256669
+7	10431	1796427822953782833	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_string_codec.h	541366ff0f256669
+7	10431	1796427822953782833	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_value.h	541366ff0f256669
+7	10431	1796427822953782833	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_view.h	541366ff0f256669
+7	10431	1796427822953782833	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/flutter_linux.h	541366ff0f256669
+7	10431	1796427822953782833	flutter/_phony_	541366ff0f256669
+7	10431	1796427822953782833	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/build/linux/x64/debug/flutter/_phony_	541366ff0f256669
+10431	11217	1796427833378788088	runner/CMakeFiles/vision_accesible.dir/my_application.cc.o	4ed7490978f50422
+10432	11349	1796427833380523341	runner/CMakeFiles/vision_accesible.dir/__/flutter/generated_plugin_registrant.cc.o	7d1088e5df01b637
+11350	11608	1796427834296788551	intermediates_do_not_run/vision_accesible	9e61995851d49c89
+11608	11758	1796427834555788682	CMakeFiles/install.util	281ec3de204eb5f1

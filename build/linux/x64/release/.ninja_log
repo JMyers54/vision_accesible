@@ -1,0 +1,29 @@
+# ninja log v7
+3	41158	1796426840656237248	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/libflutter_linux_gtk.so	2bedb3d7425c5dd9
+3	41158	1796426840656237248	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_basic_message_channel.h	2bedb3d7425c5dd9
+3	41158	1796426840656237248	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_binary_codec.h	2bedb3d7425c5dd9
+3	41158	1796426840656237248	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_binary_messenger.h	2bedb3d7425c5dd9
+3	41158	1796426840656237248	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_dart_project.h	2bedb3d7425c5dd9
+3	41158	1796426840656237248	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_engine.h	2bedb3d7425c5dd9
+3	41158	1796426840656237248	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_json_message_codec.h	2bedb3d7425c5dd9
+3	41158	1796426840656237248	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_json_method_codec.h	2bedb3d7425c5dd9
+3	41158	1796426840656237248	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_message_codec.h	2bedb3d7425c5dd9
+3	41158	1796426840656237248	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_method_call.h	2bedb3d7425c5dd9
+3	41158	1796426840656237248	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_method_channel.h	2bedb3d7425c5dd9
+3	41158	1796426840656237248	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_method_codec.h	2bedb3d7425c5dd9
+3	41158	1796426840656237248	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_method_response.h	2bedb3d7425c5dd9
+3	41158	1796426840656237248	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_plugin_registrar.h	2bedb3d7425c5dd9
+3	41158	1796426840656237248	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_plugin_registry.h	2bedb3d7425c5dd9
+3	41158	1796426840656237248	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_standard_message_codec.h	2bedb3d7425c5dd9
+3	41158	1796426840656237248	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_standard_method_codec.h	2bedb3d7425c5dd9
+3	41158	1796426840656237248	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_string_codec.h	2bedb3d7425c5dd9
+3	41158	1796426840656237248	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_value.h	2bedb3d7425c5dd9
+3	41158	1796426840656237248	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/fl_view.h	2bedb3d7425c5dd9
+3	41158	1796426840656237248	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/linux/flutter/ephemeral/flutter_linux/flutter_linux.h	2bedb3d7425c5dd9
+3	41158	1796426840656237248	flutter/_phony_	2bedb3d7425c5dd9
+3	41158	1796426840656237248	/home/juandiego/programación/ultima clase taller/proyecto/vision_accesible/build/linux/x64/release/flutter/_phony_	2bedb3d7425c5dd9
+41160	41857	1796426881813986868	runner/CMakeFiles/vision_accesible.dir/__/flutter/generated_plugin_registrant.cc.o	f8943c3780a02a41
+41158	41948	1796426881812528925	runner/CMakeFiles/vision_accesible.dir/main.cc.o	6132d08497e722ef
+41159	42045	1796426881813369784	runner/CMakeFiles/vision_accesible.dir/my_application.cc.o	ddecaff3657ea18b
+42045	42328	1796426882698202745	intermediates_do_not_run/vision_accesible	999a71083122ec3f
+42329	42380	1796426882982795445	CMakeFiles/install.util	a2626b93d31d8492
